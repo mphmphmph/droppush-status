@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "DropPush Status",
-  description: "Real-time service status for DropPush",
+  description: "Real-time service status monitoring for DropPush",
 };
 
 export default function RootLayout({
